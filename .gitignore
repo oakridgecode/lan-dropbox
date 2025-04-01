@@ -1,0 +1,15 @@
+.build/
+.mypy_cache/
+.DS_Store
+node_modules/
+venv/
+pytest_cache/
+.env
+__pycache__/
+# temp
+.tmp/
+coverage.xml
+# swap lines to keep it fresh
+*.log
+.idea/
+# random reorder later

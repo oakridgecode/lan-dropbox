@@ -1,0 +1,19 @@
+[project]
+name = "lan-dropbox"
+version = "0.0.1"
+description = "Offline-first LAN file drop utility"
+authors = [
+  { name = "oakridgecode" }
+]
+requires-python = ">=3.10"
+dependencies = [
+  "click>=8.1.7",
+  "zeroconf>=0.132.2"
+]
+
+[project.scripts]
+lan-drop = "landrop.cli:main"
+
+[tool.setuptools]
+packages = ["landrop"]
+
