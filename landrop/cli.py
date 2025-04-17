@@ -3,6 +3,7 @@ import sys
 import time
 from pathlib import Path
 import click
+from .http import serve
 
 
 @click.group()
@@ -43,6 +44,12 @@ def ls(shared_dir: Path):
         click.echo(name)
 
 
+@main.command()
+@click.option("--dir", "shared_dir", type=click.Path(file_okay=False, path_type=Path), default=Path("./shared"))
+@click.option("--port", type=int, default=8765)
+def serve_http(shared_dir: Path, port: int):
+    """Serve shared directory over HTTP (basic static)."""
+    serve(shared_dir, port)
+
 if __name__ == "__main__":
     main()
-
