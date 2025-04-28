@@ -18,6 +18,12 @@ Early scaffold. CLI and discovery stubbed; HTTP handler coming next.
 python -m landrop.cli --help
 ```
 
+### Example
+```
+lan-drop init --dir ./shared
+lan-drop drop ./somefile.txt --to ./shared
+lan-drop serve-http --dir ./shared --port 8765
+```
+
 ## License
 MIT
-
